@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("storedProcedure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5aa3ccd6d4ee2e77b073b99612d0a1b549110f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("storedProcedure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("storedProcedure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
